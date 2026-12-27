@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "vars": {
+    "teamwainDir": "/tmp/teamwain",
+    "files.reviewChecklist": "REVIEW.md"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "consent",
+      "version": 2,
+      "profiles": [
+        "web-pwa",
+        "web-auth",
+        "expo",
+        "flutter",
+        "android-kotlin",
+        "ios-swift",
+        "python-data"
+      ],
+      "when": "The app will hold real data about pay, health, attendance, evaluation of people or job applicants.",
+      "asks": "Bez otázky, jen to člověku oznam. Před vložením skutečných dat appka ukáže upozornění a požádá o potvrzení, se smyšlenými daty jde pracovat hned.",
+      "file": "consent/BLOCK.md"
+    },
+    {
+      "id": "export-print",
+      "version": 2,
+      "profiles": [
+        "web-pwa",
+        "web-auth"
+      ],
+      "when": "People need the data on paper, as a PDF or in Excel.",
+      "asks": "Co potřebujete dostat ven: vytištěný list (nebo PDF), tabulku do Excelu, nebo obojí?",
+      "file": "export-print/BLOCK.md"
+    },
+    {
+      "id": "import-data",
+      "version": 1,
+      "profiles": [
+        "web-pwa"
+      ],
+      "when": "People already keep the data in Excel, a CSV file or another table and want it in the app.",
+      "asks": "Chcete do appky dostat i to, co už v tabulce máte, nebo začít s prázdnou?",
+      "file": "import-data/BLOCK.md"
+    },
+    {
+      "id": "photos",
+      "version": 3,
+      "profiles": [
+        "web-pwa"
+      ],
+      "when": "A record needs a picture taken or chosen on a phone.",
+      "asks": "Stačí, aby fotky zůstaly jen v tomto zařízení, nebo je mají vidět i ostatní?",
+      "file": "photos/BLOCK.md"
+    },
+    {
+      "id": "reminders",
+      "version": 2,
+      "profiles": [
+        "web-pwa",
+        "web-auth"
+      ],
+      "when": "People must not forget a date, a deadline or a repeating task.",
+      "asks": "Stačí upozornění po otevření appky a záznam v kalendáři, nebo má zpráva přijít sama i se zavřenou appkou?",
+      "file": "reminders/BLOCK.md"
+    },
+    {
+      "id": "trash",
+      "version": 1,
+      "profiles": [
+        "web-pwa"
+      ],
+      "when": "Something can be deleted in the app and losing it by mistake would hurt.",
+      "asks": "Bez otázky, jen to člověku oznam. Smazané věci zůstanou 30 dní v koši a půjdou vrátit.",
+      "file": "trash/BLOCK.md"
+    }
+  ]
+}

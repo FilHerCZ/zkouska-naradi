@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "ref": "v0.7.1",
+  "files": {
+    ".claude/hooks/addon-guard-folders.mjs": {
+      "sha256": "2b019185b59047cbb469526dc8125a3858c115d2b1be7560e363471033b28ab0",
+      "wrote": true
+    },
+    ".claude/hooks/addon-guard-parse.mjs": {
+      "sha256": "e42a1eb144ea5d692d0faf25f43d297a1211c0715c232c66271fe3721f7f8ae7",
+      "wrote": true
+    },
+    ".claude/hooks/addon-guard.mjs": {
+      "sha256": "44b643e9093c242512ca8eeca735b921f9f1b29c17d9636cfd33f6afb2340ea9",
+      "wrote": true
+    },
+    ".claude/hooks/connector-guard.mjs": {
+      "sha256": "623a9c99daf5b7dc68b6e59a9db93ff581290722d7564a2daf1c7c989a4295a8",
+      "wrote": true
+    },
+    ".claude/hooks/session-start.sh": {
+      "sha256": "afbe4bb687616f3391953f4f72b60987d14271bb4a82917562ba8e23cf7ea7d0",
+      "wrote": true
+    },
+    ".claude/routines/bezpecnostni-hlidka.md": {
+      "sha256": "f73e5d40b6beb18a37e381e938eeb0fef81fc2b2e80d2e4d815d7b158b8a4622",
+      "wrote": true
+    },
+    ".claude/routines/dorovnani.md": {
+      "sha256": "2f613ffa4ccdeb7281a875a436a25f2bb4118a20ec5a403ea3bce45cdc57e2fc",
+      "wrote": true
+    },
+    ".claude/routines/hlidka-chatu.md": {
+      "sha256": "29b15db2a246b99e671919f40fb3e58a5e9acc383755befb14931f7670ea6317",
+      "wrote": true
+    },
+    ".claude/routines/hodinova.md": {
+      "sha256": "7daf40eac81afe5d0213c1742430fea01a4d407b31166c27bd3bdea0091fc844",
+      "wrote": true
+    },
+    ".claude/routines/implementator.md": {
+      "sha256": "ca6cab578fd25c276ad72656f4ae8357e14c3a2fe37c0c76c600c90405ebece4",
+      "wrote": true
+    },
+    ".claude/routines/nocni-smena.md": {
+      "sha256": "1bd563b808d53fef628777dc2d0329aec171cc107bc3e9f17efc76beb9144f48",
+      "wrote": true
+    },
+    ".claude/routines/opravar.md": {
+      "sha256": "b264055afd6765e8ecacfeaf94b7d78481f2181fa87ead6e7877fc3f8159c1c5",
+      "wrote": true
+    },
+    ".claude/routines/recenzent.md": {
+      "sha256": "d7d35bd86edf9e566845de7296e94da72ca47ad3ba2ef5f84e671c607b3d5ffc",
+      "wrote": true
+    },
+    ".claude/routines/revizor-zadani.md": {
+      "sha256": "84820af621a1059407f7cc45211b7e9fa843a37dc3c9ed4eae1d21e9bd10ade4",
+      "wrote": true
+    },
+    ".claude/routines/zadavatel.md": {
+      "sha256": "2f16ef65d0a41e518a80ae43123ddf68e94d2be96ca27224a70731f088193ff8",
+      "wrote": true
+    },
+    ".claude/rules/automatizace-schvalovani.md": {
+      "sha256": "19d66df234b61ead20627016fcdf7a23ca62e5130cc6174a32f018617245ad1c",
+      "wrote": true
+    },
+    ".claude/rules/brana-git.md": {
+      "sha256": "014019b014d4ccf6c5d00981124a2ef65028feb7e284b70423e46eedb22f0156",
+      "wrote": true
+    },
+    ".claude/rules/release-vlak.md": {
+      "sha256": "f082f28f18708a1bde1578e4bab778ee0a3310263a796ee0a75a70bd453d8b6c",
+      "wrote": true
+    },
+    ".claude/rules/testy-skenery.md": {
+      "sha256": "7f54403349ee1dd2c367d3aa846cdfef4dbb56767ec38b4002c0cfeff2a58973",
+      "wrote": true
+    },
+    ".claude/settings.json": {
+      "sha256": "38a566ccd9e6e299d0e46b1e4208e08fc535a275df16118fd92a76e23570cfe4",
+      "wrote": true
+    },
+    ".github/ISSUE_TEMPLATE/help.yml": {
+      "sha256": "b76b54847d06cc7e65979a1f944c188b88f1b2fb1268c55c86dea8c8468bc13f",
+      "wrote": true
+    },
+    ".github/dependabot.yml": {
+      "sha256": "c51fa4198263fc7fd9bb2b64dc1058bfe32e53ab16958b6ee342d5bc23887982",
+      "fingerprint": "a12975e6f94f5c434e9e6de26026baf7f37bdb58e897323f6756d2b22dfa32c5",
+      "wrote": true
+    },
+    ".github/workflows/ack.yml": {
+      "sha256": "6a27b6163d292cc71de4a9e7dcb74489dfa0f43663aae3bada90f106532e43ff",
+      "fingerprint": "cce9dc39ea944aed9d10c72850c912b72ebb03355a4bd934c686aa1bd0572f6f"
+    },
+    ".github/workflows/ai-stall.yml": {
+      "sha256": "c6f2626aaafce775ff7e653cace78bbeffb1dfa5ec4b9831520923e58bad7963",
+      "fingerprint": "770a49ae64858eec20bd1b7c46f56db92c8db02d6d09052d6cf0b22296b54132"
+    },
+    ".github/workflows/app-build.yml": {
+      "sha256": "71c838cb69622d3b79be440f5617fe3fde55ea3fbc7ab39a24822cf4c9abb234",
+      "fingerprint": "6365109700de40e793a058f5355e3901417e0f26a1f78144a83ed47d1c013fca"
+    },
+    ".github/workflows/app-preview.yml": {
+      "sha256": "7caeacc56287c2a28bb381270c7a649371993d0ade4296551342736d498cc106",
+      "fingerprint": "bd9a0d6a3517da09516aea4b3d8a28057b638cf4e9c7a962dc8260c3f4c2d39e"
+    },
+    ".github/workflows/app-schedule.yml": {
+      "sha256": "2756cab4fb6217f40c8b57cc845f9b35a7cc376ca4d2ae5199a228cdabae998b",
+      "fingerprint": "bb8a90c20578d035a33bcc4b26e786ba15cbbd25fdb89c7f49c85b6010058567"
+    },
+    ".github/workflows/backend-keepalive.yml": {
+      "sha256": "e5ededfd1f44cb63cfaaf2f52ecb1df7e3119e76239dbdd9c3b0f5651efc406f",
+      "fingerprint": "a790e3f0b4c5c95693cb5c789657d45a9d5c2773b5589e3f98e8ef72bd8eb7f6"
+    },
+    ".github/workflows/backend-migrate.yml": {
+      "sha256": "21f3f7d7b8f71f8c7a025715a3cb09b54235c38a8edada91229324bcb7113c3a",
+      "fingerprint": "3119d675e289cc336c95e575593324ac0f2472c7b5b771f7d8b3f50cae11603a"
+    },
+    ".github/workflows/brake-train.yml": {
+      "sha256": "b3579771ab06a35634f3eef4d6570c00982e49dc2040008a94af327ca3c1d813",
+      "fingerprint": "2fa1ea927fb0d8b1074582bb682fdc05d56c366049aa9ade3832fa3ec867a6bb"
+    },
+    ".github/workflows/branches-cleanup.yml": {
+      "sha256": "1851ca5b2b533764a32cc66c40205cf3c59c401dbdcad371f0a1660b0724f7ea",
+      "fingerprint": "de68c624545ecc2532bdfb2e8e8a0ffdcc6125ed067773198e89585be8543220"
+    },
+    ".github/workflows/ci-manual.yml": {
+      "sha256": "45d15982bf808f247de4272709349855f0cd9310313cb2f79e840d3f6cdf775a",
+      "fingerprint": "065bad1665e5e9da1618df599f67673d2f4d4d97e4fe822c7239f8228eba4427"
+    },
+    ".github/workflows/day-summary.yml": {
+      "sha256": "f4260176d5eda0998dbaa347a56f69f94508c43756590fdb008ceb467a16a6b7",
+      "fingerprint": "9b1413465f61bc3bd48da1f9f03b8562c446e6912010b1505e1df11bc97b4c01"
+    },
+    ".github/workflows/dead-code.yml": {
+      "sha256": "de4a2c98dface2e473ea835be3cb5e860e9de4632140d662cf471c95342eb076",
+      "fingerprint": "49a88d50bdb65e0f6b3eb6cda5baa8da6f5e6aeb4e96ef49ce0f539e0dfc8980"
+    },
+    ".github/workflows/deploy-pages.yml": {
+      "sha256": "320ad9483740649f4707748ae6b85757ca49049577f0dec1375cde8d2f11be4a",
+      "fingerprint": "d06e8c8320c3dbdd4835530d977102fb05cbbefac445ad86060604d1af695016"
+    },
+    ".github/workflows/dispatch-tick.yml": {
+      "sha256": "83e267c0879f12721df1c5ec05fcc011981ea7b2897ba6b919e0c9fb9ebe4cdb",
+      "fingerprint": "7b5c748c4432f7f1306011361e26e09f8538f0be7722de01e02a63c855c0cefd"
+    },
+    ".github/workflows/flake-hunt.yml": {
+      "sha256": "5387bbabd455446fa09b81343366f40ab91499b824bb8cf8beb4c0909571f41f",
+      "fingerprint": "1adaaf5ece6a0991d2c5f94265e54dc8538d8fa794dd2cf8c663641d007d4d2e"
+    },
+    ".github/workflows/help.yml": {
+      "sha256": "9c3753ccf6c699ec110b902341997193a691eebad511e7aa12c81d4a05de8bfc",
+      "fingerprint": "34ab325a040d306f635b33e6d72b279c110cdf6db9a6a31e79436ba3a47fccb4"
+    },
+    ".github/workflows/hotfix.yml": {
+      "sha256": "1263d5297ca5eaed7c4fcfeea856688f96b0d5c2bee1e846033f2cce2f06e64e",
+      "fingerprint": "5891536836f7c48593c964a3d384914f8e6cd5ed794a1aba2d934964cac85fc0"
+    },
+    ".github/workflows/master-health.yml": {
+      "sha256": "61c48d2815089849c5ed2af6ef7d27143e6704ad756ad929dcac6759d3afc2c7",
+      "fingerprint": "d23048807dac430fd6049f329c559155e26c40abf29c2eb23a395e7a913984ec"
+    },
+    ".github/workflows/night-summary.yml": {
+      "sha256": "28b0415fc418a78a62c08d0bdf6e95f37a045b817cabb91065eda2c519a3caf8",
+      "fingerprint": "d1e06ab285b0ccf6eecd6cb1bcb7a3e2e3ea7a405ea9f512f4ee7f6233f95e48"
+    },
+    ".github/workflows/pr-health.yml": {
+      "sha256": "7561b6698262f1b79984642ed450c79bd7d9d4f0b513b108b5fa914c4d3b26d8",
+      "fingerprint": "76f0f0ab6515dd3b2377f561eabd2a91f91da8bdbb76ea4b91cfe97534d25bf4"
+    },
+    ".github/workflows/pr-preview-cleanup.yml": {
+      "sha256": "2977663817ac8ae9790a1a4d24af5210ab33f977f117003ed58f4f2258ec0dad",
+      "fingerprint": "43c3cb0fd3ecff973bb81dabfe8f90342a0f71c079583968d13bf706cd20c564"
+    },
+    ".github/workflows/pr-preview.yml": {
+      "sha256": "84a43e99cd2092c06bbd7b1bb440c640fd317e9088659670aebe905c97a61e1a",
+      "fingerprint": "d708bacd96f65fbb03545fd20df5c77d2410a537b4597081b83c1ee0124f64a5"
+    },
+    ".github/workflows/pr-tests.yml": {
+      "sha256": "8780f59ac5935136d8dd4de578bf0ec1ea03dee87ec3c6cffa65eb82def13c21",
+      "fingerprint": "a8f2cfb69250249b31f60e4043b75319fa3e0f39ce07860d24dfdef83886dbab"
+    },
+    ".github/workflows/prompt-label-sync.yml": {
+      "sha256": "aa8762b78a5ae4431e12f8a9336d0be99cc98cc844c990eadd1aea40f9bf55d5",
+      "fingerprint": "0054f7a346a6aa24095c78133cc295917a0bfde7527082702453de788b266be6"
+    },
+    ".github/workflows/repomap.yml": {
+      "sha256": "ace41378ebcd4ae8af4b7b001f7c1b6260d14c08b8918b94a0ea9b7d73336b4d",
+      "fingerprint": "3b87222609c22adbda59a57215218630989394e45327f49f7cef03ec09cb2e11"
+    },
+    ".github/workflows/review-record.yml": {
+      "sha256": "3e5c953c150a55c62a1bd7f9bde075713c611b70ed85d8fa5f90278229a5cebf",
+      "fingerprint": "a04b5bb330f5bb732c7282f40ec307fd11b446296dd6737d87e6823b574deed9"
+    },
+    ".github/workflows/setup-check.yml": {
+      "sha256": "06e6dae8e299872bd3e06221f43a1d953879675f32621f2e9eee434e95e5c1a6",
+      "fingerprint": "9bf6aea214f789f0baf41f6ade0ee0d7c69956a71bfb5526046f88ddac352fcc"
+    },
+    ".github/workflows/teamwain-b-tap.yml": {
+      "sha256": "ed330d0ef49be74f6070e0c8f3a85471b370e587cb7023de93b2ee794ea59216",
+      "fingerprint": "f0783594e1c02bf246084dac06fcae603eff997c13e0958f975e0db67d395760"
+    },
+    ".github/workflows/teamwain-captain.yml": {
+      "sha256": "bff93581ecf7ca3bb91655f512d33a549233cbcb90436f7390a0887cd4c3930b",
+      "fingerprint": "2373a6476e5712d151c3ad82167e160d6fdb8ef84ba3d0866b0786ac845a1c75"
+    },
+    ".github/workflows/teamwain-ship-workflows.yml": {
+      "sha256": "df2c690098c784dd28d0a43564de999bc242de4f219b695216524ebfc756c798",
+      "fingerprint": "956b92492aca519bd00b0d8f5d392a5a6460a34c38f8a8353c783c21d780a29a"
+    },
+    ".github/workflows/teamwain-unblock-on-push.yml": {
+      "sha256": "208521627f8dc1d37baf84907826e2d0f92eba0ac7d8cc98fe2dd75627449aca",
+      "fingerprint": "2586ebe8f7518093522ec15ad2c7eb03039011587774be56328caa133f5c7d42"
+    },
+    ".github/workflows/teamwain-window.yml": {
+      "sha256": "238f75662c8cd868c4e4357589bf48f82c0980786838f0811906d3a135d73d70",
+      "fingerprint": "94c6315e5ca67c9eab47c25af7a7a8f5c0ca7affcbf0005204c73308bc5a8b8a"
+    },
+    ".github/workflows/undo.yml": {
+      "sha256": "0dc24833fe28063baddfc3be5cd4e18636d35ad0c83885e5759d4997a71b5990",
+      "fingerprint": "ad0eac17b6172b9d949fc188d623cfd572759fe9f975990586ed5d873c695f10"
+    },
+    ".github/workflows/update-automerge.yml": {
+      "sha256": "486658f2a642005681454c7233f890f0d546c43cc82f45b4462ae218e29d876c",
+      "fingerprint": "e33f2cb5b0266d1169a2bfbae086d0e0b1750d2dc962ba9d30fb7f60d229278f"
+    },
+    ".github/workflows/update.yml": {
+      "sha256": "dac92a5f1d1269b91c745eb49d965e354888031568a470752e6e7c57591c376a",
+      "fingerprint": "9781d285eac4b4e3b60d1aeb99bb68bd400e7ebf21b76d40bac460e937aa5453"
+    },
+    ".semgrep/VERSION": {
+      "sha256": "d70c0731dc935e12ced7a2521e1f3b9f79d534550cdf69851dd0dc24278ec585",
+      "wrote": true
+    },
+    ".semgrep/baseline.json": {
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "wrote": true
+    },
+    ".semgrep/fixtures/no-browser-secret.js": {
+      "sha256": "8c2e6f37e6dc1108057dd87c27ea22a93da22bafe784db5bfbdc29646c24c71b",
+      "wrote": true
+    },
+    ".semgrep/fixtures/no-eval-inline.html": {
+      "sha256": "a73b7fa2fe3b74ba401a633707e559495c47b050b9a65b7daafdb82cb030dd9c",
+      "wrote": true
+    },
+    ".semgrep/fixtures/no-eval.js": {
+      "sha256": "4624939ac9e43847ab4cc4632d9751a97ce969075f49887d1a7662b394840b0e",
+      "wrote": true
+    },
+    ".semgrep/fixtures/no-rls-off.sql": {
+      "sha256": "a1aab413b63f640152907b72e64124567dd8383b10a9e84542eacfea892401b8",
+      "wrote": true
+    },
+    ".semgrep/fixtures/no-unsafe-html-inline.html": {
+      "sha256": "83cece1476ebc06b1a0574456ec4d53408bd4b13b1f747e25f43045bcce9aaf2",
+      "wrote": true
+    },
+    ".semgrep/fixtures/no-unsafe-html.tsx": {
+      "sha256": "d5920a3a94fb6f8e43a6cd09a97fc76714a398bc05658eafc97b97a26e296f4e",
+      "wrote": true
+    },
+    ".semgrep/requirements.txt": {
+      "sha256": "8bc275ee84724c942a73ccb351eb3760bed8fe5954458f22f03d0b7aa060f4ab",
+      "wrote": true
+    },
+    ".semgrep/rules/no-browser-secret.yml": {
+      "sha256": "b5b702c719beac86d9cc0a1ec0bfc4c074da3ad1fff7112e2fc4be3c0ffed8b0",
+      "wrote": true
+    },
+    ".semgrep/rules/no-eval-inline.yml": {
+      "sha256": "6a191c5d67c1f7a9b30b5c701165bc2a2e24dd9c1d412b594539262ba0208782",
+      "wrote": true
+    },
+    ".semgrep/rules/no-eval.yml": {
+      "sha256": "59669b129d80e80c6e38449f386c22177a7c72880e122ede223308667326beb9",
+      "wrote": true
+    },
+    ".semgrep/rules/no-rls-off.yml": {
+      "sha256": "dfb46b0f1b262089afc04714c2fd604743c856d9466a606db6f1ba99f9daba0f",
+      "wrote": true
+    },
+    ".semgrep/rules/no-unsafe-html-inline.yml": {
+      "sha256": "4c11c136d4257acabb7de4b0d4e71a8fc2828e7cf52808991761253a75a8bb6b",
+      "wrote": true
+    },
+    ".semgrep/rules/no-unsafe-html.yml": {
+      "sha256": "42ce57d7570257915d767662f674ff94e5be494eb2d51f3d51bd843a54b6df3c",
+      "wrote": true
+    },
+    ".teamwain/blocks/consent/BLOCK.md": {
+      "sha256": "1c6b6a1a235dd32a6826a184eedfda44eb142078c1cb3b722201296dbf6b3e6e",
+      "wrote": true
+    },
+    ".teamwain/blocks/export-print/BLOCK.md": {
+      "sha256": "c6083527685946a78835854bd4281c40689f4864b94288fb30db089cc87484bd",
+      "wrote": true
+    },
+    ".teamwain/blocks/import-data/BLOCK.md": {
+      "sha256": "5132bfa3c7053f01df6184b21e7e8a0ab7ea3593d2b707ac582fae51b6ccbac1",
+      "wrote": true
+    },
+    ".teamwain/blocks/index.json": {
+      "sha256": "df2b5ca33dc1c1bb7b5553797ce273abe2cfb40f71b23f3b95ddfb1ff3b36d55",
+      "wrote": true
+    },
+    ".teamwain/blocks/photos/BLOCK.md": {
+      "sha256": "757a756bef416c85137f328f1a2d140a92611608ccd0a6b0cefee364bf423c26",
+      "wrote": true
+    },
+    ".teamwain/blocks/reminders/BLOCK.md": {
+      "sha256": "62ceb6bc3f867750d283aa814d3e47634a8377af010dfd935b7d71ca1fc0c663",
+      "wrote": true
+    },
+    ".teamwain/blocks/trash/BLOCK.md": {
+      "sha256": "70c9a4c69e9495b1cd575c35ef02283332820183a50ce708908bb6e1e5a17db8",
+      "wrote": true
+    },
+    "CLAUDE.md": {
+      "sha256": "524274b2b42807e10d873c0d6a8cbe6017aabea73e230f2ab574f740eac47632",
+      "wrote": true
+    },
+    "REVIEW.md": {
+      "sha256": "19ac9b29e012b8c9b8c752c8984b3919580472f23069637b8336fb4c96b45549",
+      "wrote": true
+    },
+    "deploy/approval-tiers.json": {
+      "sha256": "304e099c33168d58567f046e8f8232d30fb4b524b3efb94117ec0fa87ad9631b",
+      "wrote": true
+    },
+    "deploy/approved-ai-addons.json": {
+      "sha256": "845a9162dcbb23f47c3ba77e55fa531905f99a83c0bd40379755d60b01cb9c20",
+      "wrote": true
+    },
+    "deploy/deps-audit.json": {
+      "sha256": "8dae2095771d836a9d7ccd7ddc2b871e9a2c53f573bd108b81fd5ea21f08c984",
+      "wrote": true
+    },
+    "deploy/dispatch.json": {
+      "sha256": "84b24ca8962d24e64ad1288cd7474c3a9f86ce16a53fa7838b9b932b39b1d4c0",
+      "wrote": true
+    },
+    "deploy/gate-risk.json": {
+      "sha256": "3e8e8127d1b5f76148059472ab5fa91d46d6a5a84f286d8f2e8e632d6ac62ae5",
+      "wrote": true
+    },
+    "deploy/local-checks.json": {
+      "sha256": "189216bb3618df281dd1fa09b0584a6d9c744f26e834358beff8692e37faa5b4",
+      "wrote": true
+    },
+    "deploy/pr-repair.json": {
+      "sha256": "1d29aef0f13996065dd1aa6138ba96707bfc6bd04b56d3e4e8908702c13787e2",
+      "wrote": true
+    },
+    "deploy/release-train.json": {
+      "sha256": "302e3b9ab972185717561ca8331f6b85b55db70325c210471305ca4af7a81bb2",
+      "wrote": true
+    },
+    "deploy/risk.json": {
+      "sha256": "82fb4476e18c5c2640b5845cc1b9251b7517ea32d357dfe43a7fbd1d1759586e",
+      "wrote": true
+    },
+    "deploy/ruleset.json": {
+      "sha256": "90f252cede3471ba78f5db9ef2b728d66c6ba5a1ed489732dee8a530ad28b2a6",
+      "wrote": true
+    },
+    "deploy/semgrep-starter.json": {
+      "sha256": "a30f5d2c4b0b115c687934475ba3278508e73adee667b919325bac2d28f39a57",
+      "wrote": true
+    },
+    "deploy/work-queue.json": {
+      "sha256": "9b961cd47ca64eb77bd89922f9c2f775d131056b31d368389d1c42c876c4e626",
+      "wrote": true
+    }
+  },
+  "extras": {
+    ".teamwain/routines-setup.md": {
+      "sha256": "eaa10e9e30609820316ca12d2290052ff28a1be1615d0ac889267e2dcdb4e2a9",
+      "wrote": true
+    },
+    "docs/instalace.md": {
+      "sha256": "9f0629037db761ac6a843b3449332bd032b5ef5be881f929732ad7b837baff7b",
+      "wrote": true
+    },
+    "package-lock.json": {
+      "sha256": "2d95ce98dcde9525a2a970a6655e24117f367da840293f79550a54950ba34e8c",
+      "wrote": true
+    },
+    "package.json": {
+      "sha256": "aad0dd90df3ad8aa531e8e573a40145e78e5c80c258d55c318985d583d9cc414",
+      "wrote": true
+    },
+    "teamwain.config.json": {
+      "sha256": "4da4d4499c1e93ddb8545ac4d84ef31c2d507c3af861ea70ed81eb65af0c6d18",
+      "wrote": true
+    },
+    "teamwain.templates.json": {
+      "sha256": "a9a9a0992b67709b227c624dba10bd8e757fc01e7dac5288eb64fb97200bb347",
+      "wrote": true
+    }
+  }
+}

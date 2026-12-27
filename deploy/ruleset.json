@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "requiredChecks": [
+    "pr-tests / PR testy"
+  ]
+}

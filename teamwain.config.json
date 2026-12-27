@@ -1,0 +1,98 @@
+{
+  "$schema": "https://raw.githubusercontent.com/teamwain/teamwain/main/schemas/teamwain.config.schema.json",
+  "schemaVersion": 1,
+  "project": {
+    "repo": "FilHerCZ/zkouska-naradi",
+    "defaultBranch": "main",
+    "timezone": "Europe/Prague",
+    "language": "cs",
+    "private": false
+  },
+  "trust": {
+    "actors": [
+      "FilHerCZ"
+    ]
+  },
+  "runners": {
+    "control": "ubuntu-24.04",
+    "gate": "ubuntu-24.04",
+    "deploy": "ubuntu-24.04"
+  },
+  "adapters": {
+    "deploy": "pages",
+    "approve": "none",
+    "notify": "console",
+    "sessions": "claude-routines"
+  },
+  "commands": {
+    "install": "npm ci --ignore-scripts",
+    "build": "npm run build",
+    "check": "npm run check",
+    "checkFull": "npm run check:full"
+  },
+  "slop": {
+    "archiveDir": "docs/archiv",
+    "budgets": {
+      "docLinesTotal": {
+        "max": 3000,
+        "exclude": [
+          ".claude/**",
+          ".github/**",
+          "CLAUDE.md",
+          "AGENTS.md",
+          "REVIEW.md"
+        ]
+      }
+    }
+  },
+  "workflows": {
+    "notifyBotTokenSecret": "NOTIFY_BOT_TOKEN",
+    "notifyChatIdSecret": "NOTIFY_CHAT_ID",
+    "eventHmacSecret": "EVENT_HMAC_SECRET",
+    "repoRef": "github.repository"
+  },
+  "files": {
+    "dispatch": "deploy/dispatch.json",
+    "workQueue": "deploy/work-queue.json",
+    "releaseTrain": "deploy/release-train.json",
+    "risk": "deploy/risk.json",
+    "gateRisk": "deploy/gate-risk.json",
+    "prRepair": "deploy/pr-repair.json",
+    "approvalTiers": "deploy/approval-tiers.json",
+    "localChecks": "deploy/local-checks.json",
+    "ruleset": "deploy/ruleset.json",
+    "depsAudit": "deploy/deps-audit.json",
+    "semgrep": "deploy/semgrep-starter.json",
+    "approvedAiAddons": "deploy/approved-ai-addons.json"
+  },
+  "plan": {
+    "first": true
+  },
+  "updates": {
+    "autoMerge": "on"
+  },
+  "ai": {
+    "mode": "chat-task",
+    "window": "always"
+  },
+  "dispatch": {
+    "mode": "actions"
+  },
+  "adapterOptions": {
+    "sessions-claude-routines": {
+      "routines": {
+        "implementator-sonnet": "ROUTINE_IMPLEMENTATOR_SONNET_ID",
+        "recenzent-a": "ROUTINE_IMPLEMENTATOR_SONNET_ID",
+        "zadavatel-sonnet": "ROUTINE_IMPLEMENTATOR_SONNET_ID"
+      },
+      "tokenEnvByRole": {
+        "implementator-sonnet": "ROUTINE_IMPLEMENTATOR_SONNET_TOKEN",
+        "recenzent-a": "ROUTINE_IMPLEMENTATOR_SONNET_TOKEN",
+        "zadavatel-sonnet": "ROUTINE_IMPLEMENTATOR_SONNET_TOKEN"
+      }
+    }
+  },
+  "app": {
+    "profile": "web-pwa"
+  }
+}
